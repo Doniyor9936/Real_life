@@ -7,6 +7,7 @@ const root = join(import.meta.dirname, '..');
 
 export const buildTypeOrmOptions = (config: ConfigType<typeof databaseConfig>): DataSourceOptions => ({
   type: 'postgres',
+  url:config.url,
   host: config.host,
   port: config.port,
   username: config.username,

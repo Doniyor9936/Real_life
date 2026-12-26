@@ -14,6 +14,7 @@ export const appConfig = registerAs('app', () => ({
 }));
 
 export const databaseConfig = registerAs('database', () => ({
+  url: process.env.DATABASE_URL,
   host: env.POSTGRES_HOST,
   port: env.POSTGRES_PORT,
   username: env.POSTGRES_USER,
